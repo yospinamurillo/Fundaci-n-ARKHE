@@ -3,224 +3,124 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fundación ARKHE | Arte · Memoria · Naturaleza · Tecnología</title>
+    <title>ARKHE Foundation</title>
     <meta
       name="description"
-      content="Fundación ARKHE impulsa comunidades y territorios desde el arte, la memoria, la naturaleza y la tecnología."
+      content="Fundación ARKHE: arquitectura, innovación e investigación al servicio de las comunidades."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500&display=swap"
+      rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container nav-wrap">
-        <a href="#inicio" class="brand" aria-label="Fundación ARKHE inicio">
-          <span class="brand-mark">A</span>
-          <span>ARKHE</span>
-        </a>
-
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
-          Menú
-        </button>
-
-        <div class="nav-links" id="navMenu">
-          <a href="#nosotros">Nosotros</a>
-          <a href="#principios">Principios</a>
-          <a href="#programas">Programas</a>
-          <a href="#impacto">Impacto</a>
-          <a href="#contacto">Contacto</a>
-        </div>
+    <main class="browser-shell">
+      <div class="browser-bar" aria-hidden="true">
+        <span class="dot red"></span>
+        <span class="dot amber"></span>
+        <span class="dot green"></span>
       </div>
-    </header>
 
-    <main>
-      <section class="hero reveal" id="inicio">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <span class="eyebrow">Arte · Memoria · Naturaleza · Tecnología · Comunidad</span>
-            <h1>Volver al origen para construir futuro.</h1>
+      <div class="page">
+        <header class="site-header">
+          <a class="brand" href="#inicio" aria-label="ARKHE Foundation inicio">
+            <svg class="brand-mark" viewBox="0 0 38 38" role="img" aria-label="ARKHE">
+              <path d="M19 4 32 31M19 4 6 31M10.5 23.5h17M13.5 18h11" />
+            </svg>
+            <span>ARKHE <b>FOUNDATION</b></span>
+          </a>
+
+          <nav class="nav-links" id="navMenu" aria-label="Navegación principal">
+            <a href="#nosotros">About</a>
+            <a href="#arquitectura">Architecture</a>
+            <a href="#innovacion">Innovation</a>
+            <a href="#iniciativas">Initiatives</a>
+            <a href="#investigacion">Research</a>
+          </nav>
+
+          <a class="action-button" href="#contacto">Take Action</a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu">
+            <span></span><span></span>
+          </button>
+        </header>
+
+        <section class="hero" id="inicio">
+          <div class="hero-copy reveal">
+            <h1>SHAPING THE FUTURE<br /><span>OF ARCHITECTURE &amp; INNOVATION</span></h1>
             <p>
-              Fundación ARKHE es una organización con sede en Bogotá que articula arte,
-              memoria, conocimiento y tecnología para fortalecer comunidades urbanas y rurales
-              de Colombia.
+              The ARKHE Foundation fosters groundbreaking research, sustainable urban
+              design, and visionary architecture to harmonize our built environment.
             </p>
             <div class="hero-actions">
-              <a href="#contacto" class="btn primary">Quiero colaborar</a>
-              <a href="#nosotros" class="btn secondary">Conoce más</a>
+              <a class="button button-primary" href="#nosotros">Discover Our Vision</a>
+              <a class="button button-secondary" href="#iniciativas">Explore Projects</a>
             </div>
           </div>
 
-          <div class="hero-visual" aria-label="Visual de la fundación">
-            <div class="orb orb-one"></div>
-            <div class="orb orb-two"></div>
-            <div class="visual-card">
-              <span class="mini-tag">Sembrando memoria</span>
-              <h3>Territorio, cultura y comunidad</h3>
-              <ul>
-                <li>Arte y creatividad</li>
-                <li>Memoria y identidad</li>
-                <li>Innovación con sentido</li>
-              </ul>
+          <div class="hero-art reveal" aria-label="Arquitectura futurista sostenible">
+            <div class="grid-lines"></div>
+            <div class="building">
+              <div class="tower tower-left"></div>
+              <div class="tower tower-right"></div>
+              <div class="ring ring-back"></div>
+              <div class="ring ring-front"></div>
+              <div class="green green-one"></div>
+              <div class="green green-two"></div>
+              <div class="green green-three"></div>
+              <div class="base"></div>
+              <div class="glow-point point-one"></div>
+              <div class="glow-point point-two"></div>
+              <div class="glow-point point-three"></div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="about reveal" id="nosotros">
-        <div class="container about-grid">
+        <section class="focus" id="iniciativas">
+          <h2>OUR IMPACT AND FOCUS</h2>
+          <div class="focus-grid">
+            <article class="focus-card reveal" id="arquitectura">
+              <span class="card-number">01</span>
+              <div class="card-visual visual-architecture" role="img" aria-label="Arquitectura contemporánea integrada con naturaleza"></div>
+              <div class="card-overlay"></div>
+              <p><small>01 /</small><br />ARCHITECTURAL<br />VANGUARD</p>
+            </article>
+
+            <article class="focus-card reveal" id="innovacion">
+              <span class="card-number">02</span>
+              <div class="card-visual visual-innovation" role="img" aria-label="Laboratorio de innovación tecnológica"></div>
+              <div class="card-overlay"></div>
+              <p><small>02 /</small><br />TECHNOLOGICAL<br />INNOVATION</p>
+            </article>
+
+            <article class="focus-card reveal" id="investigacion">
+              <span class="card-number">03</span>
+              <div class="card-visual visual-fellowship" role="img" aria-label="Equipo global colaborando"></div>
+              <div class="card-overlay"></div>
+              <p><small>03 /</small><br />GLOBAL<br />FELLOWSHIPS</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="details" id="nosotros">
           <div>
-            <span class="eyebrow">Nosotros</span>
-            <h2>Una fundación para regenerar la relación con la vida.</h2>
-            <p>
-              ARKHE nace como un espacio de encuentro entre arte, memoria, naturaleza y tecnología.
-              Buscamos abrir caminos para que comunidades, organizaciones y territorios puedan
-              imaginar y construir futuros más justos, sostenibles y creativos.
-            </p>
-            <p>
-              A través de investigación, educación, arte y cooperación, fortalecemos procesos que
-              convierten la sensibilidad cultural en acción social y territorial.
-            </p>
-
-            <div class="pill-list" aria-label="Pilares de la fundación">
-              <span class="pill">Arte</span>
-              <span class="pill">Memoria</span>
-              <span class="pill">Naturaleza</span>
-              <span class="pill">Tecnología</span>
-              <span class="pill">Comunidad</span>
-            </div>
+            <span>About ARKHE</span>
+            <h2>Designing systems that help communities and nature thrive together.</h2>
           </div>
+          <p>
+            We connect research, art, engineering and public action to build
+            regenerative futures across territories.
+          </p>
+        </section>
 
-          <div class="about-visual" aria-label="Representación visual de la fundación">
-            <div class="quote">
-              <strong>“Cultura, territorio y tecnología al servicio de la vida.”</strong>
-              <span>Fundación ARKHE</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="principios reveal" id="principios">
-        <div class="container">
-          <div class="section-head narrow">
-            <span class="eyebrow">Principios</span>
-            <h2>Un enfoque integrado para transformar realidades.</h2>
-          </div>
-
-          <div class="feature-grid">
-            <article class="feature-card">
-              <div class="feature-icon">✦</div>
-              <h3>Investigación</h3>
-              <p>Entendemos el territorio desde su memoria, sus relatos y sus dinámicas para actuar con rigor y sensibilidad.</p>
-            </article>
-            <article class="feature-card">
-              <div class="feature-icon">❍</div>
-              <h3>Diseño</h3>
-              <p>Creamos procesos culturales y pedagógicos que conectan saberes, comunidades y herramientas de innovación.</p>
-            </article>
-            <article class="feature-card">
-              <div class="feature-icon">◌</div>
-              <h3>Acción</h3>
-              <p>Convertimos ideas en iniciativas concretas con impacto social, territorial y colectivo.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="programs reveal" id="programas">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">Programas</span>
-            <h2>Espacios de transformación cultural y comunitaria.</h2>
-          </div>
-
-          <div class="program-grid">
-            <article class="program-card">
-              <div class="program-visual" aria-hidden="true"></div>
-              <div class="program-body">
-                <h3>Arte y memoria</h3>
-                <p>
-                  Procesos de creación colectiva, narrativas territoriales y recuperación de
-                  historias que fortalecen el sentido de pertenencia.
-                </p>
-              </div>
-            </article>
-
-            <article class="program-card">
-              <div class="program-visual" aria-hidden="true" style="background: linear-gradient(135deg, #e3efe2, #dfe7f4);"></div>
-              <div class="program-body">
-                <h3>Territorio y naturaleza</h3>
-                <p>
-                  Iniciativas orientadas al cuidado del entorno, la soberanía ecológica y la
-                  convivencia con los sistemas vivos.
-                </p>
-              </div>
-            </article>
-
-            <article class="program-card">
-              <div class="program-visual" aria-hidden="true" style="background: linear-gradient(135deg, #f2e4d8, #dfeaf6);"></div>
-              <div class="program-body">
-                <h3>Innovación social</h3>
-                <p>
-                  Escritura creativa, herramientas digitales, educación y prototipos que articulan
-                  saberes con tecnologías para la cooperación.
-                </p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="impacto" class="reveal">
-        <div class="container">
-          <div class="section-head">
-            <span class="eyebrow">Impacto</span>
-            <h2>Construimos vínculos duraderos con el territorio.</h2>
-          </div>
-
-          <div class="metrics">
-            <div class="metric">
-              <strong class="count" data-target="1">0</strong>
-              <span>Propósito: conectar comunidades con su identidad y futuro.</span>
-            </div>
-            <div class="metric">
-              <strong class="count" data-target="3">0</strong>
-              <span>Dimensiones esenciales: arte, naturaleza y tecnología.</span>
-            </div>
-            <div class="metric">
-              <strong class="count" data-target="999">0</strong>
-              <span>Oportunidades para aprender, crear y transformar.</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cta reveal" id="contacto">
-        <div class="container">
-          <div>
-            <span class="eyebrow" style="color: #f4d7be;">Contacto</span>
-            <h2>¿Quieres acompañar esta visión?</h2>
-            <p>
-              Aunar esfuerzos entre creatividad, comunidad y tecnología es clave para construir
-              territorios con memoria, sentido y posibilidad.
-            </p>
-          </div>
-
-          <div style="display:flex; justify-content:flex-end;">
-            <a href="mailto:hola@arkhe.org" class="btn secondary">hola@arkhe.org</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <div>
-          <strong>Fundación ARKHE</strong><br />
-          Arte · Memoria · Naturaleza · Tecnología · Comunidad
-        </div>
-        <div>Bogotá, Colombia</div>
+        <footer class="footer" id="contacto">
+          <span>ARKHE Foundation</span>
+          <a href="mailto:hola@arkhe.org">hola@arkhe.org</a>
+        </footer>
       </div>
-    </footer>
-
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
